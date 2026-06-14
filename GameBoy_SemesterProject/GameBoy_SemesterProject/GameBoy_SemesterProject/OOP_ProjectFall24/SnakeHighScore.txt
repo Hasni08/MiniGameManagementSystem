@@ -1,4 +1,0 @@
-Alice	100
-Bob	90
-Charlie	80
-ALIRAZA	15
