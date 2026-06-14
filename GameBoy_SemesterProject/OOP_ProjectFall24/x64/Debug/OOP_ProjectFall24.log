@@ -1,0 +1,32 @@
+﻿  HighScores.cpp
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\HighScores.h(180,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'HighScores.cpp')
+  
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\HighScores.h(180,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'HighScores.cpp')
+  
+  SnakeGame.cpp
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\HighScores.h(180,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'SnakeGame.cpp')
+  
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\HighScores.h(180,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'SnakeGame.cpp')
+  
+  SnakeGameEngine.cpp
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\SnakeGameEngine.cpp(15,14): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\SnakeGameEngine.cpp(24,51): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\SnakeGameEngine.cpp(24,35): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\SnakeGameEngine.cpp(110,52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\SnakeGameEngine.cpp(110,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\SnakeGameEngine.cpp(139,14): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\SnakeGameEngine.cpp(148,51): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\SnakeGameEngine.cpp(148,35): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  main.cpp
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\HighScores.h(180,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\OOP_ProjectFall24\HighScores.h(180,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'main.cpp')
+  
+  Generating Code...
+  OOP_ProjectFall24.vcxproj -> C:\Users\Umar Hussain\Desktop\OOP_ProjectFall24\x64\Debug\OOP_ProjectFall24.exe

@@ -1,0 +1,23 @@
+Umar     1000
+Ali     500UmarHussain	200
+UmarHussain	200
+UmarHussain	200
+UmarHussain	700
+UmarHussain	200
+UmarHussain	200
+UmarHussain	200
+UmarHussain	1000
+Hello	900
+JameBond	1000
+Umar	200
+Hello	200
+jj	900
+jamesbond	200
+hh	200
+hh	900
+hello	200
+gg	1000
+jj	1000
+Hello G	1000
+has	400
+hassan	200
